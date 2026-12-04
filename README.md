@@ -13,9 +13,9 @@ El proyecto empieza en el hardware: un servidor físico con **Proxmox VE**. Sobr
 ```
 ┌──────────────────────────┐        SSH (clave ed25519)        ┌──────────────────────────────┐
 │  Estación de trabajo     │  ───────────────────────────────▶ │  Servidor Proxmox VE 9.3     │
-│  Omarchy (Arch Linux)    │        HTTPS :8006 (web UI)       │  pve.evershop.infra               │
-│  Git · Terminal · VS Code│                                    │  16 GB RAM · 512 GB NVMe     │
-└──────────────────────────┘                                    └──────────────────────────────┘
+│  Omarchy (Arch Linux)    │        HTTPS :8006 (web UI)       │  pve.evershop.infra          │
+│  Git · Terminal · VS Code│                                   │  16 GB RAM · 512 GB NVMe     │
+└──────────────────────────┘                                   └──────────────────────────────┘
 ```
 
 ## Stack
